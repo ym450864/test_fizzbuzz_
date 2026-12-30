@@ -8,3 +8,6 @@ def test_3_fizz():
 
 def test_5_buzz ():
     assert fizzbuzz(5) == "Buzz"
+
+def test_15_fizzbuzz():
+    assert fizzbuzz(15) == "Fizzbuzz"
