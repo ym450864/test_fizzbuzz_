@@ -6,3 +6,6 @@ def fizzbuzz(n):
     elif n % 5 == 0:
         return "Buzz"
     return str(n)
+
+if __name__ == "__main___":
+    print('\n'.join(fizzbuzz(i) for i in range(1, 101)))
